@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Languages and tools">
+  <rect width="1200" height="150" rx="22" fill="#000000"/>
+  <text x="600" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Languages &amp; Tools</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <g transform="translate(70,66)"><rect width="120" height="44" rx="22" fill="#262626"/><text x="60" y="29" fill="#fff">HTML</text></g>
+    <g transform="translate(210,66)"><rect width="120" height="44" rx="22" fill="#262626"/><text x="60" y="29" fill="#fff">CSS</text></g>
+    <g transform="translate(350,66)"><rect width="140" height="44" rx="22" fill="#ffffff"/><text x="70" y="29" fill="#111827">JavaScript</text></g>
+    <g transform="translate(510,66)"><rect width="120" height="44" rx="22" fill="#262626"/><text x="60" y="29" fill="#fff">React</text></g>
+    <g transform="translate(650,66)"><rect width="120" height="44" rx="22" fill="#262626"/><text x="60" y="29" fill="#fff">Node.js</text></g>
+    <g transform="translate(790,66)"><rect width="120" height="44" rx="22" fill="#262626"/><text x="60" y="29" fill="#fff">Express</text></g>
+    <g transform="translate(930,66)"><rect width="140" height="44" rx="22" fill="#262626"/><text x="70" y="29" fill="#fff">MongoDB</text></g>
+  </g>
+</svg>
