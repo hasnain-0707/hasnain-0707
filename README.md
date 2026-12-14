@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/terminal.svg" alt="Hasnain Tahir terminal" width="100%" />
+
 <img src="assets/profile.svg" alt="Hasnain Tahir - MERN Stack Developer" width="100%" />
 
 <p>
