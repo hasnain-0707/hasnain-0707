@@ -4,10 +4,10 @@
 
 <p>
   <a href="https://hasnain-nine.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://github.com/hasnain-0707">
-    <img src="https://img.shields.io/badge/GitHub-hasnain--0707-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-hasnain--0707-181717?style=for-the-badge" alt="GitHub" />
   </a>
 </p>
 
@@ -15,17 +15,17 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 Currently building web development projects with the **MERN Stack**
-- 🌱 Learning and improving **React.js, Node.js and Express.js**
-- 💻 Interested in modern, responsive and user-friendly web applications
-- 🎯 Goal: Build useful, scalable and real-world applications
-- 📍 Based in **Bhakkar, Punjab, Pakistan**
+- Currently building web development projects with the **MERN Stack**
+- Learning and improving **React.js, Node.js and Express.js**
+- Interested in modern, responsive and user-friendly web applications
+- Goal: Build useful, scalable and real-world applications
+- Based in **Bhakkar, Punjab, Pakistan**
 
 ---
 
-## 🛠️ Languages and Tools
+## Languages and Tools
 
 <p align="center">
   <img src="assets/skills.svg" alt="Languages and tools" width="100%" />
@@ -33,7 +33,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
@@ -44,10 +44,10 @@
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hasnain-0707&show_icons=true&theme=graywhite&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hasnain-0707&show_icons=false&theme=graywhite&hide_border=true" alt="GitHub stats" />
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
 
 ---
 
-## 🤝 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://hasnain-nine.vercel.app"><b>Portfolio</b></a>
@@ -66,7 +66,7 @@
 
 <div align="center">
 
-### Thanks for visiting my profile! ❤️
+### Thanks for visiting my profile! 
 
 ⭐ Feel free to explore my repositories.
 
