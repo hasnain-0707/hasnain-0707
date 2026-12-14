@@ -40,7 +40,7 @@
 <text class="anim d1" x="367" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">GitHub Profile</text>
 <text class="anim d1" x="70" y="624" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#a3a3a3" text-anchor="start">Bhakkar, Punjab, Pakistan</text>
 <text class="anim d1" x="70" y="652" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#a3a3a3" text-anchor="start">github.com/hasnain-0707</text>
-<g transform="translate(730,150)"><rect width="400" height="360" rx="20" fill="#000000" stroke="#ffffff" stroke-opacity="0.25"/><rect width="400" height="48" rx="20" fill="#262626"/><circle cx="30" cy="24" r="7" fill="#ffffff"/><circle cx="56" cy="24" r="7" fill="#a3a3a3"/><circle cx="82" cy="24" r="7" fill="#525252"/>
+<g><rect x="730" y="150" width="400" height="360" rx="20" fill="#000000" stroke="#ffffff" stroke-opacity="0.25"/><rect x="730" y="150" width="400" height="48" rx="20" fill="#262626"/><circle cx="760" cy="174" r="7" fill="#ffffff"/><circle cx="786" cy="174" r="7" fill="#a3a3a3"/><circle cx="812" cy="174" r="7" fill="#525252"/>
 <text class="anim d1" x="842" y="181" font-family="Consolas, monospace" font-size="16" font-weight="400" fill="#d4d4d4" text-anchor="start">hasnain.js</text>
 <text class="anim d1" x="764" y="252" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#ffffff" text-anchor="start">const&#160;developer&#160;=&#160;{</text>
 <text class="anim d1" x="764" y="286" font-family="Consolas, monospace" font-size="20" font-weight="400" fill="#e5e5e5" text-anchor="start">&#160;&#160;name:&#160;'Hasnain&#160;Tahir',</text>
